@@ -1,0 +1,312 @@
+```html
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Els sistemes operatius</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            color: #222;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #173b68;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #24558b;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px auto;
+            padding: 25px;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #173b68;
+        }
+
+        .capa {
+            padding: 15px;
+            margin: 8px auto;
+            text-align: center;
+            color: white;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+
+        .usuari {
+            background-color: #777;
+            width: 50%;
+        }
+
+        .aplicacions {
+            background-color: #3978b8;
+            width: 65%;
+        }
+
+        .sistema {
+            background-color: #20856b;
+            width: 80%;
+        }
+
+        .maquinari {
+            background-color: #bd7624;
+            width: 95%;
+        }
+
+        .ceba {
+            text-align: center;
+            background-color: #dce9f8;
+            padding: 20px;
+            border-radius: 50%;
+            max-width: 600px;
+            margin: auto;
+        }
+
+        .anell {
+            padding: 20px;
+            margin: 8px;
+            border-radius: 50%;
+        }
+
+        .anell1 { background-color: #b7d4f1; }
+        .anell2 { background-color: #83b9df; }
+        .anell3 { background-color: #4b91c5; color: white; }
+        .anell4 { background-color: #24558b; color: white; }
+
+        .familia {
+            background-color: #eaf2fb;
+            border: 2px solid #3978b8;
+            border-radius: 8px;
+            padding: 12px;
+            margin: 10px;
+            text-align: center;
+        }
+
+        .columnes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #173b68;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Els sistemes operatius</h1>
+    <p>Definició, capes i famílies de Linux</p>
+</header>
+
+<nav>
+    <a href="#definicio">Definició posicional</a>
+    <a href="#capes">Esquema de capes</a>
+    <a href="#linux">Famílies de Linux</a>
+</nav>
+
+<section id="definicio">
+
+    <h2>1. Definició posicional del sistema operatiu</h2>
+
+    <p>
+        Un sistema operatiu (SO) és el programari principal
+        d'un ordinador o dispositiu electrònic que gestiona
+        el maquinari i proporciona serveis als programes
+        d'aplicació.
+    </p>
+
+    <p>
+        És l'intermediari entre l'usuari, les aplicacions
+        i el maquinari.
+    </p>
+
+    <h3>Esquema posicional</h3>
+
+    <div class="capa usuari">USUARI</div>
+    <div class="capa aplicacions">APLICACIONS</div>
+    <div class="capa sistema">SISTEMA OPERATIU</div>
+    <div class="capa maquinari">MAQUINARI</div>
+
+    <h3>Funcions principals</h3>
+
+    <ul>
+        <li>Gestió de processos.</li>
+        <li>Gestió de memòria RAM.</li>
+        <li>Gestió de fitxers i carpetes.</li>
+        <li>Gestió de dispositius.</li>
+        <li>Gestió d'usuaris i seguretat.</li>
+        <li>Interfície d'usuari.</li>
+    </ul>
+
+</section>
+
+<section id="capes">
+
+    <h2>2. Esquema de capes (la ceba)</h2>
+
+    <p>
+        El sistema operatiu es pot representar com una ceba,
+        on cada capa envolta les altres. Les capes externes
+        són les més pròximes a l'usuari i les internes
+        s'encarreguen de gestionar el maquinari.
+    </p>
+
+    <div class="ceba">
+
+        <div class="anell anell1">
+            USUARI I INTERFÍCIE
+
+            <div class="anell anell2">
+                APLICACIONS
+
+                <div class="anell anell3">
+                    SISTEMA OPERATIU
+
+                    <div class="anell anell4">
+                        MAQUINARI
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <h3>Explicació de les capes</h3>
+
+    <ul>
+        <li><b>Usuari:</b> persona que utilitza l'ordinador.</li>
+        <li><b>Aplicacions:</b> programes que utilitza l'usuari.</li>
+        <li><b>Sistema operatiu:</b> gestiona els recursos de l'ordinador.</li>
+        <li><b>Maquinari:</b> components físics de l'ordinador.</li>
+    </ul>
+
+</section>
+
+<section id="linux">
+
+    <h2>3. Esquema de les famílies de Linux</h2>
+
+
+</section>
+
+<section id="capes">
+
+    <h2>2. Esquema de capes (la ceba)</h2>
+
+    <p>
+        El sistema operatiu es pot representar com una ceba,
+        on cada capa envolta les altres. Les capes externes
+        són les més pròximes a l'usuari i les internes
+        s'encarreguen de gestionar el maquinari.
+    </p>
+
+    <div class="ceba">
+
+        <div class="anell anell1">
+            USUARI I INTERFÍCIE
+
+            <div class="anell anell2">
+                APLICACIONS
+
+                <div class="anell anell3">
+                    SISTEMA OPERATIU
+
+                    <div class="anell anell4">
+                        MAQUINARI
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <h3>Explicació de les capes</h3>
+
+    <ul>
+        <li><b>Usuari:</b> persona que utilitza l'ordinador.</li>
+        <li><b>Aplicacions:</b> programes que utilitza l'usuari.</li>
+        <li><b>Sistema operatiu:</b> gestiona els recursos de l'ordinador.</li>
+        <li><b>Maquinari:</b> components físics de l'ordinador.</li>
+    </ul>
+
+</section>
+
+<section id="linux">
+
+    <h2>3. Esquema de les famílies de Linux</h2>
+
+    <p>
+        Linux és un sistema basat en un nucli que utilitzen
+        moltes distribucions diferents. Aquestes distribucions
+        es poden agrupar en diverses famílies.
+    </p>
+
+    <h3>Famílies principals</h3>
+
+    <div class="columnes">
+
+        <div class="familia">
+            <h3>Debian</h3>
+            <p>Debian</p>
+            <p>↓</p>
+            <p>Ubunturch Linux</h3>
+            <p>Arch Linux</p>
+            <p>↓</p>
+            <p>Manjaro</p>
+        </div>
+
+        <div class="familia">
+            <h3>Altres famílies</h3>
+            <p>openSUSE</p>
+            <p>Slackware</p>
+            <p>Gentoo</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>Treball de sistemes operatius - HTML</p>
+</footer>
+
+</body>
+</html>
+```
